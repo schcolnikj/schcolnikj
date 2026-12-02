@@ -9,13 +9,13 @@
 <rect x="560" y="28" width="242" height="78" rx="6" fill="#0d0e10" stroke="#34353a"/>
 <text x="574" y="50" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92" letter-spacing="1">PATTERN 2026</text>
 <text x="788" y="50" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92" text-anchor="end" letter-spacing="1">STREAK 12</text>
-<text x="574" y="90" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="34" fill="#ef7200" font-weight="700">2,460</text>
+<text x="574" y="90" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="34" fill="#ef7200" font-weight="700">2,466</text>
 <text x="680" y="90" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#9a9a92">HITS</text>
-<text x="788" y="90" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ef7200" text-anchor="end" font-weight="700">46 / WK</text>
+<text x="788" y="90" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#ef7200" text-anchor="end" font-weight="700">47 / WK</text>
 <circle cx="60" cy="160" r="20" fill="#2c2d31" stroke="#44454b"/>
-<line x1="60" y1="160" x2="57.4" y2="146.2" stroke="#ef7200" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="60" y1="160" x2="58.0" y2="146.1" stroke="#ef7200" stroke-width="2.5" stroke-linecap="round"/>
 <text x="60" y="200" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92" text-anchor="middle" letter-spacing="1">TEMPO</text>
-<text x="60" y="215" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#ece4d2" text-anchor="middle" font-weight="600">46/wk</text>
+<text x="60" y="215" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#ece4d2" text-anchor="middle" font-weight="600">47/wk</text>
 <circle cx="150" cy="160" r="20" fill="#2c2d31" stroke="#44454b"/>
 <line x1="150" y1="160" x2="143.6" y2="147.5" stroke="#ef7200" stroke-width="2.5" stroke-linecap="round"/>
 <text x="150" y="200" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92" text-anchor="middle" letter-spacing="1">STREAK</text>
@@ -25,9 +25,9 @@
 <text x="240" y="200" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92" text-anchor="middle" letter-spacing="1">PEAK</text>
 <text x="240" y="215" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#ece4d2" text-anchor="middle" font-weight="600">March</text>
 <circle cx="330" cy="160" r="20" fill="#2c2d31" stroke="#44454b"/>
-<line x1="330" y1="160" x2="328.8" y2="146.0" stroke="#ef7200" stroke-width="2.5" stroke-linecap="round"/>
+<line x1="330" y1="160" x2="329.2" y2="146.0" stroke="#ef7200" stroke-width="2.5" stroke-linecap="round"/>
 <text x="330" y="200" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92" text-anchor="middle" letter-spacing="1">DAYS ON</text>
-<text x="330" y="215" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#ece4d2" text-anchor="middle" font-weight="600">176</text>
+<text x="330" y="215" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#ece4d2" text-anchor="middle" font-weight="600">178</text>
 <rect x="600" y="144" width="44" height="32" rx="4" fill="#2c2d31"/>
 <path d="M626 152 L614 160 L626 168 Z M636 152 L624 160 L636 168 Z" fill="#ece4d2"/>
 <rect x="652" y="144" width="44" height="32" rx="4" fill="#ef7200"/>
@@ -44,6 +44,7 @@
 <rect x="455.3" y="238" width="51.8" height="216" rx="3" fill="#25272b"/>
 <rect x="558.9" y="238" width="64.7" height="216" rx="3" fill="#25272b"/>
 <rect x="675.4" y="238" width="64.7" height="216" rx="3" fill="#25272b"/>
+<rect x="791.9" y="238" width="12.9" height="216" rx="3" fill="#25272b"/>
 <circle cx="125.2" cy="246" r="2" fill="#4a1d19"/>
 <circle cx="138.1" cy="246" r="2" fill="#4a1d19"/>
 <circle cx="151.1" cy="246" r="2" fill="#4a1d19"/>
@@ -469,7 +470,9 @@
 <rect class="pad" x="780.1" y="392" width="10.4" height="22" rx="2" fill="#2c2d31" fill-opacity="1"/>
 <rect class="pad" x="780.1" y="420" width="10.4" height="22" rx="2" fill="#2c2d31" fill-opacity="1"/>
 <rect class="pad" x="793.1" y="252" width="10.4" height="22" rx="2" fill="#2c2d31" fill-opacity="1"/>
-<rect class="pad" x="793.1" y="280" width="10.4" height="22" rx="2" fill="#2c2d31" fill-opacity="1"/>
+<rect class="pad on" x="793.1" y="280" width="10.4" height="22" rx="2" fill="#ef7200" fill-opacity="0.3"/>
+<rect class="pad on" x="793.1" y="308" width="10.4" height="22" rx="2" fill="#ef7200" fill-opacity="0.3"/>
+<rect class="pad" x="793.1" y="336" width="10.4" height="22" rx="2" fill="#2c2d31" fill-opacity="1"/>
 <g class="run">
 <rect x="119" y="252" width="12.4" height="198" rx="3" fill="#ffffff" fill-opacity="0.08"/>
 <circle cx="125.2" cy="246" r="2.8" fill="#ff3b30"/>
@@ -486,4 +489,5 @@
 <text x="625.8" y="472" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92">Sep</text>
 <text x="677.6" y="472" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92">Oct</text>
 <text x="742.3" y="472" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92">Nov</text>
+<text x="794.1" y="472" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#9a9a92">Dec</text>
 </svg>
