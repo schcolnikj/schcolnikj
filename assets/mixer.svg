@@ -3,76 +3,71 @@
 <rect width="830" height="350" rx="14" fill="#1e1f22"/>
 <text x="28" y="40" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#ef7200" font-weight="700" letter-spacing="3">MIXER</text>
 <text x="802" y="40" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#9a9a92" text-anchor="end">one channel per month · fader = commits</text>
-<rect x="51" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="40" y="247.0" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="40" x2="66" y1="254.0" y2="254.0" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="53" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Nov</text>
-<text x="53" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">0</text>
-<rect x="101" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="90" y="228.1" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="90" x2="116" y1="235.1" y2="235.1" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="103" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Dec</text>
-<text x="103" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">47</text>
-<rect x="151" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="140" y="234.1" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="140" x2="166" y1="241.1" y2="241.1" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="153" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Jan</text>
-<text x="153" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">32</text>
-<rect x="201" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="190" y="236.1" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="190" x2="216" y1="243.1" y2="243.1" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="203" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Feb</text>
-<text x="203" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">27</text>
-<rect x="251" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap peak" x="240" y="67.0" width="26" height="14" rx="3" fill="#ef7200"/>
-<line x1="240" x2="266" y1="74.0" y2="74.0" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="253" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Mar</text>
-<text x="253" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">447</text>
-<rect x="301" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="290" y="135.5" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="290" x2="316" y1="142.5" y2="142.5" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="303" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Apr</text>
-<text x="303" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">277</text>
-<rect x="351" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="340" y="178.5" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="340" x2="366" y1="185.5" y2="185.5" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="353" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">May</text>
-<text x="353" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">170</text>
-<rect x="401" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="390" y="90.8" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="390" x2="416" y1="97.8" y2="97.8" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="403" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Jun</text>
-<text x="403" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">388</text>
-<rect x="451" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="440" y="168.5" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="440" x2="466" y1="175.5" y2="175.5" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="453" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Jul</text>
-<text x="453" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">195</text>
-<rect x="501" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="490" y="188.2" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="490" x2="516" y1="195.2" y2="195.2" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="503" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Aug</text>
-<text x="503" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">146</text>
-<rect x="551" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="540" y="72.6" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="540" x2="566" y1="79.6" y2="79.6" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="553" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Sep</text>
-<text x="553" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">433</text>
-<rect x="601" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="590" y="171.3" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="590" x2="616" y1="178.3" y2="178.3" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="603" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Oct</text>
-<text x="603" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">188</text>
-<rect x="651" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="640" y="201.9" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="640" x2="666" y1="208.9" y2="208.9" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="653" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Nov</text>
-<text x="653" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">112</text>
-<rect x="701" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
-<rect class="cap" x="690" y="245.4" width="26" height="14" rx="3" fill="#ece4d2"/>
-<line x1="690" x2="716" y1="252.4" y2="252.4" stroke="#1e1f22" stroke-width="1.5"/>
-<text x="703" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Dec</text>
-<text x="703" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">4</text>
+<rect x="52.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="41.5" y="239.8" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="41.5" x2="67.5" y1="246.8" y2="246.8" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="54.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Dec</text>
+<text x="54.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">18</text>
+<rect x="105.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="94.5" y="234.1" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="94.5" x2="120.5" y1="241.1" y2="241.1" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="107.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Jan</text>
+<text x="107.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">32</text>
+<rect x="158.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="147.5" y="236.1" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="147.5" x2="173.5" y1="243.1" y2="243.1" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="160.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Feb</text>
+<text x="160.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">27</text>
+<rect x="211.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap peak" x="200.5" y="67.0" width="26" height="14" rx="3" fill="#ef7200"/>
+<line x1="200.5" x2="226.5" y1="74.0" y2="74.0" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="213.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Mar</text>
+<text x="213.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">447</text>
+<rect x="264.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="253.5" y="135.5" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="253.5" x2="279.5" y1="142.5" y2="142.5" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="266.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Apr</text>
+<text x="266.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">277</text>
+<rect x="317.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="306.5" y="178.5" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="306.5" x2="332.5" y1="185.5" y2="185.5" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="319.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">May</text>
+<text x="319.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">170</text>
+<rect x="370.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="359.5" y="90.8" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="359.5" x2="385.5" y1="97.8" y2="97.8" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="372.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Jun</text>
+<text x="372.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">388</text>
+<rect x="423.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="412.5" y="168.5" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="412.5" x2="438.5" y1="175.5" y2="175.5" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="425.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Jul</text>
+<text x="425.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">195</text>
+<rect x="476.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="465.5" y="188.2" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="465.5" x2="491.5" y1="195.2" y2="195.2" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="478.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Aug</text>
+<text x="478.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">146</text>
+<rect x="529.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="518.5" y="72.6" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="518.5" x2="544.5" y1="79.6" y2="79.6" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="531.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Sep</text>
+<text x="531.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">433</text>
+<rect x="582.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="571.5" y="171.3" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="571.5" x2="597.5" y1="178.3" y2="178.3" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="584.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Oct</text>
+<text x="584.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">188</text>
+<rect x="635.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="624.5" y="201.9" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="624.5" x2="650.5" y1="208.9" y2="208.9" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="637.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Nov</text>
+<text x="637.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">112</text>
+<rect x="688.5" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
+<rect class="cap" x="677.5" y="245.4" width="26" height="14" rx="3" fill="#ece4d2"/>
+<line x1="677.5" x2="703.5" y1="252.4" y2="252.4" stroke="#1e1f22" stroke-width="1.5"/>
+<text x="690.5" y="280" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', system-ui, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#ece4d2" text-anchor="middle" font-weight="600">Dec</text>
+<text x="690.5" y="296" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="10" fill="#ef7200" text-anchor="middle">4</text>
 <rect class="master" x="728" y="60" width="76" height="248" rx="8" fill="#17181b"/>
 <rect x="764" y="74" width="4" height="180" rx="2" fill="#0d0e10"/>
 <rect x="753" y="67" width="26" height="14" rx="3" fill="#ef7200"/>
